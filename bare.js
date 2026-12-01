@@ -13,8 +13,8 @@
 // limitations under the License.
 'use strict'
 
-import 'bare-node-runtime/global'
+import 'bare-wdk-runtime/global'
 
-export * from './index.js' with { imports: 'bare-node-runtime/imports' }
+export * from './index.js' with { imports: 'bare-wdk-runtime/imports' }
 
-export { PricingClient, PricingProvider } from './index.js' with { imports: 'bare-node-runtime/imports' }
+export { PricingClient, PricingProvider } from './index.js' with { imports: 'bare-wdk-runtime/imports' }

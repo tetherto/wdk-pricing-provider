@@ -55,7 +55,7 @@
   },
   "dependencies": {
     "@tetherto/wdk-failover-provider": "1.0.0-beta.2",
-    "bare-node-runtime": "^1.5.2"
+    "bare-wdk-runtime": "^3.0.2"
   },
   "devDependencies": {
     "brittle": "^3.19.1",
